@@ -1,0 +1,25 @@
+{
+    "name": "C++ DEV Environment",
+    // use dockerfile to build the container
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    "workspaceFolder": "/workspace",
+    // mount the project folder into the container
+    "mounts": [
+        "source=${localWorkspaceFolder},target=/workspace,type=bind"
+    ],
+    //vscode extentions to install in the container
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-vscode.cpptools",
+                "ms-vscode.cmake-tools"
+            ]
+        }
+    },
+    //keep container running
+    "postCreateCommand": "echo 'DEV container ready!!...'",
+    // run as non root for security
+    "remoteUser": "root" // initially, change later for security
+}

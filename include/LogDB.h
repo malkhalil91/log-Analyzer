@@ -1,0 +1,1 @@
+//Handles storing LogRecord objects into SQLite. Abstracts DB operations.

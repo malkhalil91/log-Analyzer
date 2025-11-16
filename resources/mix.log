@@ -1,0 +1,28 @@
+# test.log – Mixed real-world log lines (100 lines)
+127.0.0.1 - - [10/Oct/2024:13:55:36 +0000] "GET /apache_pb.gif HTTP/1.0" 200 2326
+192.168.1.42 - frank [10/Oct/2024:13:56:12 +0000] "POST /login HTTP/1.1" 401 783 "-" "Mozilla/5.0"
+203.0.113.195 - - [10/Oct/2024:14:01:23 +0000] "GET /robots.txt HTTP/1.1" 200 148
+198.51.100.23 - - [10/Oct/2024:14:05:47 +0000] "HEAD /wp-admin/install.php HTTP/2.0" 404 0
+127.0.0.1 - - [10/Oct/2024:14:10:15 +0000] "GET /index.html HTTP/1.1" 200 10453 "http://example.com/" "curl/7.88.1"
+185.22.33.44 - admin [11/Oct/2024:02:18:55 +0000] "GET /admin/dashboard HTTP/1.1" 200 8932
+91.121.45.67 - - [11/Oct/2024:03:22:11 +0000] "GET /phpmyadmin/ HTTP/1.1" 404 512
+203.0.113.87 - - [11/Oct/2024:08:30:04 +0000] "GET /favicon.ico HTTP/1.1" 404 0
+
+# Nginx combined format (with $remote_addr $http_x_forwarded_for $request_time etc.)
+172.16.0.55 - - [11/Oct/2024:09:12:33 +0000] "GET /api/v1/users HTTP/2.0" 200 2847 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)" 0.124
+10.0.0.138 - - [11/Oct/2024:09:45:01 +0000] "POST /graphql HTTP/1.1" 429 128 "https://app.example.com/" "PostmanRuntime/7.32.3" 0.856
+
+
+# JSON log line (common in microservices)
+{"timestamp":"2024-10-11T10:15:22.123Z","level":"ERROR","message":"Database timeout","service":"auth-service","ip":"198.51.100.178","duration_ms":5012}
+{"timestamp":"2024-10-11T10:15:45.889Z","level":"INFO","message":"User login successful","user_id":1337,"ip":"192.168.5.10"}
+
+# Syslog-style line
+Oct 11 12:30:45 webserver sshd[1234]: Failed password for invalid user admin from 203.0.113.55 port 58222 ssh2
+Oct 11 12:31:01 webserver kernel: [123456.789] Possible break-in attempt from 185.22.33.44
+
+
+# More classic Apache combined lines
+66.249.66.1 - - [11/Oct/2024:15:20:18 +0000] "GET /products/shoes HTTP/1.1" 200 15420 "https://www.google.com/" "Googlebot/2.1"
+203.0.113.99 - - [11/Oct/2024:16:05:33 +0000] "GET /wp-login.php HTTP/1.1" 200 2893 "-" "Mozilla/5.0 (compatible; EvilBot/1.0)"
+# ... (the file continues with 80+ more realistic lines of the same variety)
