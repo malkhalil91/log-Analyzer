@@ -1,18 +1,37 @@
-#include "include/LogFileReader.hpp"
 #include <iostream>
+#include <vector>
+#include <string>
+#include <fstream>
+#include "LogFileReader.hpp"
+#include "LogRecord.hpp"
 
-class logReader {
+logFileReader::logFileReader(const std::string& fileName):fileName(fileName), logs(){}
 
-    public:
-    logReader(const std::string& fileName);
+logFileReader:: ~logFileReader(){}
 
+std::vector<LogRecord> logFileReader::readAllRecords(){
+    //code for getting all records
+   // ifstream logFile(fileName);
+   std::ifstream logFileStream(fileName);
+   std::string logLine;
 
-    private:
+   if (!logFileStream.is_open()){
+        std::cerr<< "ERROR... CANNOT OPEN LOG FILE: "<<fileName<<"\n";
+        return;
+    }
+    
+    while(getline(logFileStream, logLine)){
+        logs.push_back(lineParser(logLine));
+    }
+}
 
-        std::string fileName;
+LogRecord logFileReader::lineParser(const std::string& line)
+{
+    LogRecord record;
+    record.logDate="";
+    record.logLevel = "";
+    record.logMsg = "";
+    record.logTime = "";
 
-};
-
-logReader::logReader (const std::string& fileNam){
-    fileName = fileNam;
+    return record;
 }
