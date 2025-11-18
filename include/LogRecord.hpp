@@ -2,8 +2,6 @@
 
 #if !defined(LOGRECORD_HPP)
 #define LOGRECORD_HPP
-#include <string>
-
 
 // magic happens here
 struct  LogRecord
@@ -13,6 +11,10 @@ struct  LogRecord
     std::string logTime;
     std::string logLevel;
     std::string logMsg;
+    bool isValid() const{ // const: the function does not change teh state of the object, just read
+        return !logDate.empty() && !logTime.empty()&& !logLevel.empty() && !logMsg.empty();
+
+    }
 };
 
 #endif

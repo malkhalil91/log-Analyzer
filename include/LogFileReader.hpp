@@ -4,19 +4,20 @@
 
 #include <string>
 #include <vector>
-
 #include "LogRecord.hpp"
 
 class logFileReader {
     
 
     public:
-        logFileReader(const std::string& fileName );
+        explicit logFileReader(const std::string& fileName, std::size_t batchSize=1000 );
         ~logFileReader();
         std::vector<LogRecord> readAllRecords(); 
-        LogRecord lineParser(const std::string& line);
+        
     private:
         std::string fileName;
-        std::vector<LogRecord> logs;
+        std::size_t BATCH_SIZE;
+
+        LogRecord lineParser(const std::string& line);
 };
 #endif

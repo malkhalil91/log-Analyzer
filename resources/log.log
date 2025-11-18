@@ -5,3 +5,10 @@
 2025-11-13 09:07:30,789 WARN [Scheduler] com.example.ReportGenerator - Report 'Monthly Sales' generated successfully.
 2025-11-13 09:07:30,789 INFO [Scheduler] com.example.ReportGenerator - Report 'Monthly Sales' generated successfully.
 2025-11-13 09:07:30,789 OTHER [Scheduler] com.example.ReportGenerator - Report 'Monthly Sales' generated successfully.
+
+date:0-9
+time: 11-22
+level: 24-28
+Thread/Tag 29
+class/source
+msg
