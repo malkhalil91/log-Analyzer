@@ -9,6 +9,7 @@ RUN apt-get update && apt-get install -y \
     cmake \
     make \           
     gdb \            
-    git && \         
-    rm -rf /var/lib/apt/lists/* 
+    git  \  
+    libomp-dev \       
+    && rm -rf /var/lib/apt/lists/* 
 WORKDIR /workspace

@@ -6,9 +6,24 @@
 2025-11-13 09:07:30,789 INFO [Scheduler] com.example.ReportGenerator - Report 'Monthly Sales' generated successfully.
 2025-11-13 09:07:30,789 OTHER [Scheduler] com.example.ReportGenerator - Report 'Monthly Sales' generated successfully.
 
-date:0-9
-time: 11-22
-level: 24-28
-Thread/Tag 29
-class/source
-msg
+2025-11-13 09:05:15,123 ERROR [main] com.example.MyApplication - Database connection failed: Connection refused
+2025-11-13 09:06:01,456 WARN [Worker-1] com.example.UserService - User 'testuser' not found, attempting guest access.
+2025-11-13 09:07:30,789 INFO [Scheduler] com.example.ReportGenerator - Report 'Monthly Sales' generated successfully.
+2025-11-13 09:07:30,789 WARN [Scheduler] com.example.ReportGenerator - Report 'Monthly Sales' generated successfully.
+2025-11-13 09:07:30,789 WARN [Scheduler] com.example.ReportGenerator - Report 'Monthly Sales' generated successfully.
+2025-11-13 09:07:30,789 INFO [Scheduler] com.example.ReportGenerator - Report 'Monthly Sales' generated successfully.
+2025-11-13 09:07:30,789 OTHER [Scheduler] com.example.ReportGenerator - Report 'Monthly Sales' generated successfully.
+2025-11-13 09:05:15,123 ERROR [main] com.example.MyApplication - Database connection failed: Connection refused
+2025-11-13 09:06:01,456 WARN [Worker-1] com.example.UserService - User 'testuser' not found, attempting guest access.
+2025-11-13 09:07:30,789 INFO [Scheduler] com.example.ReportGenerator - Report 'Monthly Sales' generated successfully.
+2025-11-13 09:07:30,789 WARN [Scheduler] com.example.ReportGenerator - Report 'Monthly Sales' generated successfully.
+2025-11-13 09:07:30,789 WARN [Scheduler] com.example.ReportGenerator - Report 'Monthly Sales' generated successfully.
+2025-11-13 09:07:30,789 INFO [Scheduler] com.example.ReportGenerator - Report 'Monthly Sales' generated successfully.
+2025-11-13 09:07:30,789 OTHER [Scheduler] com.example.ReportGenerator - Report 'Monthly Sales' generated successfully.
+2025-11-13 09:05:15,123 ERROR [main] com.example.MyApplication - Database connection failed: Connection refused
+2025-11-13 09:06:01,456 WARN [Worker-1] com.example.UserService - User 'testuser' not found, attempting guest access.
+2025-11-13 09:07:30,789 INFO [Scheduler] com.example.ReportGenerator - Report 'Monthly Sales' generated successfully.
+2025-11-13 09:07:30,789 WARN [Scheduler] com.example.ReportGenerator - Report 'Monthly Sales' generated successfully.
+2025-11-13 09:07:30,789 WARN [Scheduler] com.example.ReportGenerator - Report 'Monthly Sales' generated successfully.
+2025-11-13 09:07:30,789 INFO [Scheduler] com.example.ReportGenerator - Report 'Monthly Sales' generated successfully.
+2025-11-13 09:07:30,789 OTHER [Scheduler] com.example.ReportGenerator - Report 'Monthly Sales' generated successfully.

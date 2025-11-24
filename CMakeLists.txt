@@ -7,10 +7,18 @@ project(LogAnalyzer)
 #c++ standard
 set(CMAKE_CXX_STANDARD 17)
 
+#find OpenMP
+find_package(OpenMP REQUIRED)
+
 #executable name and source file
 add_executable(log_analyzer
-                src/main.cpp)
+                src/main.cpp
+                src/LogFileReader.cpp
+                )
 
-#enable threading
-find_package( Thread REQUIRED)
-target_link_libraries(log_analyzer Thread::Threads)
+
+#link OpenMP
+target_link_libraries(log_analyzer OpenMP::OpenMP_CXX)
+
+#include directories
+target_include_directories(log_analyzer PRIVATE include)
